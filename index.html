@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Prompt Generator 提示词生成器</title>
+<title>Vibe Coding Notebook</title>
 <style>
 :root{font-family:Inter,"Noto Sans SC",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#222;background:#f6f5f2}*{box-sizing:border-box}body{margin:0}button,input,textarea{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #8d79eb;outline-offset:2px}.shell{max-width:1440px;margin:auto;padding:38px 38px 90px}.eyebrow{font-size:11px;letter-spacing:.18em;font-weight:800;color:#847f78}.top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}.top h1{font-size:clamp(30px,4vw,52px);letter-spacing:-.055em;margin:8px 0 10px;font-weight:750}.subtitle{color:#77716b;font-size:14px;line-height:1.8;margin:0}.actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.btn{border:1px solid #dad7d1;background:white;border-radius:9px;padding:10px 14px;font-size:12px;font-weight:700;color:#393631}.btn.dark{background:#292824;color:white;border-color:#292824}.btn:hover{filter:brightness(.96)}.toolbar{margin:35px 0 23px;display:flex;gap:12px;align-items:center;justify-content:space-between}.search{width:min(410px,100%);background:#fff;border:1px solid #dedbd5;border-radius:10px;padding:13px 16px;font-size:13px}.status{font-size:12px;color:#958f87}.layout{display:grid;grid-template-columns:245px minmax(0,1fr);gap:24px}.side{position:sticky;top:24px;align-self:start;background:#fff;border:1px solid #e8e5de;border-radius:15px;padding:19px}.side h2{font-size:11px;color:#98928b;letter-spacing:.12em;margin:0 0 14px}.nav{width:100%;border:0;background:transparent;padding:12px 10px;display:flex;align-items:center;text-align:left;gap:11px;border-radius:8px;color:#55514b;font-size:13px}.nav:hover,.nav.active{background:#f4f1ec;color:#27221e;font-weight:700}.num{font-family:monospace;color:#a7a097}.side-note{border-top:1px solid #eee9e2;margin-top:20px;padding-top:18px;color:#918b82;font-size:12px;line-height:1.8}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:19px}.style-card{background:white;border:1px solid #e5e1db;border-radius:15px;overflow:hidden;min-width:0}.preview{height:225px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}.preview.minimal{background:#f5f5f3;color:#161616;font-family:Georgia,serif}.minimal .demo-title{font-size:49px;letter-spacing:-.07em;font-weight:400}.minimal:before{content:'FORM / 001';position:absolute;top:20px;left:23px;font:10px Arial;letter-spacing:.22em}.minimal:after{content:'LESS, BUT BETTER.';position:absolute;bottom:18px;right:23px;font:10px Arial;letter-spacing:.1em}.preview.glass{background:radial-gradient(circle at 26% 85%,#c372c9 0,transparent 41%),radial-gradient(circle at 78% 22%,#5589d3 0,transparent 47%),linear-gradient(135deg,#252259,#5e3d91);color:#fff}.glass-panel{width:72%;height:125px;background:#ffffff22;border:1px solid #ffffff70;border-radius:19px;backdrop-filter:blur(16px);box-shadow:0 14px 40px #1d194640;padding:23px}.glass-panel strong{font-size:23px;letter-spacing:-.04em}.glass-panel small{display:block;opacity:.7;margin-top:12px}.glass-pills{display:flex;gap:6px;margin-top:15px}.glass-pills span{background:#ffffff3a;border:1px solid #ffffff3b;border-radius:20px;width:50px;height:8px}.preview.neu{background:#e7e9ee;color:#656b79}.neu-box{width:165px;height:125px;border-radius:24px;background:#e7e9ee;box-shadow:13px 13px 24px #bfc3cc,-13px -13px 24px #fff;display:grid;place-items:center;text-align:center}.neu-box b{font-size:34px}.neu-box small{display:block;font-size:10px;letter-spacing:.15em;margin-top:5px}.preview.cyber{background:#090b0e;color:#b5ff16;background-image:linear-gradient(#8eff0012 1px,transparent 1px),linear-gradient(90deg,#8eff0012 1px,transparent 1px);background-size:24px 24px;font-family:monospace}.cyber-box{border:2px solid #b5ff16;padding:23px 29px;box-shadow:6px 6px 0 #f6289b,0 0 28px #b5ff1640;transform:skew(-3deg)}.cyber-box b{font-size:30px;text-shadow:0 0 14px #b5ff16}.cyber-box small{display:block;color:#f76bd8;margin-top:8px}.preview.brutal{background:#f9d933;color:#111;font-family:Impact,"Arial Narrow",sans-serif}.brutal-box{border:3px solid #111;background:#faf8ed;box-shadow:9px 9px 0 #111;padding:19px 24px;transform:rotate(-4deg)}.brutal-box b{font-size:38px}.brutal-box small{display:block;font:11px monospace;margin-top:5px}.preview.y2k{background:radial-gradient(circle at 76% 23%,#faffaa,transparent 35%),linear-gradient(125deg,#ffc4e4,#b8b2ff 60%,#92e5f6);color:#7d329a}.y2k-window{width:74%;border:2px solid white;border-radius:15px;background:#ffffff9c;box-shadow:0 8px 0 #ad77dc,0 18px 27px #9065be50;overflow:hidden;transform:rotate(-3deg)}.y2k-bar{background:linear-gradient(90deg,#f08dce,#a995ef);padding:9px 13px;color:white;font:12px monospace}.y2k-text{font-size:27px;text-align:center;padding:21px 0;text-shadow:2px 2px white}.preview.luxury{background:#11100e;color:#c6aa78;font-family:Georgia,serif}.luxury-box{width:75%;border-top:1px solid #85704b;border-bottom:1px solid #85704b;text-align:center;padding:29px 0}.luxury-box b{font-size:38px;font-weight:400;letter-spacing:.08em}.luxury-box small{display:block;color:#86765b;letter-spacing:.4em;margin-top:13px;font:9px Arial}.card-body{padding:22px}.card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}.card-top h3{margin:0;font-size:20px;letter-spacing:-.035em}.en{font-size:11px;color:#99928b;margin-top:6px}.tag{font-size:10px;background:#f3f0e9;padding:5px 8px;border-radius:5px;color:#716a60;white-space:nowrap}.features{font-size:13px;line-height:1.8;color:#5b5752;min-height:45px;margin:18px 0}.label{font-size:10px;letter-spacing:.1em;color:#aaa298;font-weight:800;margin:18px 0 7px}.reference{font-size:12px;color:#756e66;min-height:20px}.prompt{background:#f7f6f3;border:1px solid #eae8e4;border-radius:9px;padding:13px;font-size:12px;color:#504b45;line-height:1.75;min-height:100px}.foot{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}.mini{border:1px solid #e9e5df;background:white;border-radius:7px;padding:8px 10px;font-size:11px;font-weight:700;color:#57524d}.mini.primary{background:#2d2b28;color:#fff;border-color:#2d2b28}.empty{grid-column:1/-1;padding:50px;text-align:center;color:#8c857c}.overlay{position:fixed;inset:0;background:#17151399;display:none;align-items:center;justify-content:center;padding:20px;z-index:5}.overlay.open{display:flex}.modal{background:#fff;border-radius:16px;padding:28px;width:min(660px,100%);max-height:92vh;overflow:auto;box-shadow:0 25px 90px #0003}.modal h2{font-size:25px;margin:0 0 6px}.modal p{font-size:12px;color:#847d74}.field{display:block;font-size:11px;font-weight:800;color:#6e675e;margin:17px 0 7px}.form-control{display:block;width:100%;border:1px solid #ded9d2;border-radius:8px;padding:11px 12px;background:#fff;font-size:13px}.form-control.textarea{resize:vertical;min-height:85px;line-height:1.7}.modal-footer{display:flex;justify-content:space-between;gap:10px;margin-top:22px}.muted{color:#8f8780}.backup-note{margin-top:23px;padding:15px;border:1px dashed #d6d1c8;border-radius:10px;font-size:12px;color:#898178;line-height:1.75}.hidden{display:none}@media(max-width:900px){.shell{padding:26px 19px}.layout{grid-template-columns:1fr}.side{position:static}.side nav{display:flex;flex-wrap:wrap}.nav{width:auto}.side-note{display:none}}@media(max-width:640px){.top{display:block}.actions{justify-content:flex-start;margin-top:19px}.cards{grid-template-columns:1fr}.toolbar{align-items:flex-start;flex-direction:column}.search{width:100%}.preview{height:205px}.side{padding:14px}}
 /* Prompt framework extension */
@@ -42,21 +42,55 @@ $('exportBtn').addEventListener('click',()=>{const data={format:'vibe-design-not
 </style>
 <script>
 (()=>{'use strict';const $=id=>document.getElementById(id);const shell=document.querySelector('.shell');const top=shell.querySelector('.top');const toolbar=shell.querySelector('.toolbar');const framework=$('framework');const layout=shell.querySelector('.layout');const notice=shell.querySelector('.backup-note');const workspace=document.createElement('div');workspace.className='workspace';workspace.innerHTML=`<aside class="side" aria-label="工作台导航"><div class="eyebrow">VIBE CODING / WORKSPACE</div><h2>我的工作台</h2><nav class="tree-nav" id="treeNav">
-<div class="tree-heading">01 · 产品与需求</div><button class="tree-link" data-page="overview">⌂　概览与使用方法</button><button class="tree-link indent" data-page="consultant">✦　P13 提示词助手</button><button class="tree-link indent" data-page="requirements">◫　产品需求解析</button>
+<div class="tree-heading">笔记</div><button class="tree-link" data-page="course">课程笔记</button><button class="tree-link" data-page="discovery"><span class="notebook-number">01</span>需求分析</button><button class="tree-link" data-page="journey"><span class="notebook-number">02</span>场景与旅程</button><button class="tree-link" data-page="page-design"><span class="notebook-number">03</span>页面设计</button><button class="tree-link" data-page="methods"><span class="notebook-number">04</span>方法论笔记</button>
+<div class="tree-heading notebook-generator">Prompt Generator</div><div class="tree-heading">01 · 产品与需求</div><button class="tree-link" data-page="overview">⌂　概览与使用方法</button><button class="tree-link indent" data-page="consultant">✦　P13 提示词助手</button><button class="tree-link indent" data-page="requirements">◫　产品需求解析</button>
 <div class="tree-heading">02 · 构建 Prompt</div><button class="tree-link" data-page="framework">▤　VCP 基础框架</button><button class="tree-link indent" data-page="fields">☷　设计层面与细节</button><button class="tree-link indent" data-page="build">⚙　Build / 验证流程</button>
+<button class="tree-link indent" data-page="single-page">▤　单页 VCP Prompt</button>
 <div class="tree-heading">03 · 视觉参考</div><button class="tree-link" data-page="styles">◈　风格索引与编辑</button>
 <div class="tree-heading">04 · 输出</div><button class="tree-link" data-page="all">▣　整合所有 Prompt <small>复制</small></button>
 </nav><p class="side-note" style="display:block">每个页面都是同一份工作草稿。填写时自动保存；重要版本请导出 JSON。</p></aside><div class="main-pane" id="mainPane"></div>`;toolbar.after(workspace);const main=$('mainPane');const newSection=(id,html)=>{let sec=document.createElement('section');sec.className='stage';sec.dataset.page=id;sec.innerHTML=html;main.append(sec);return sec};
+main.insertAdjacentHTML('beforeend', "<section class=\"stage\" data-page=\"discovery\"><div class=\"editor-card notebook-page\"><p class=\"notebook-kicker\">补充方法论</p><h2 class=\"stage-title\"><span class=\"notebook-number\">01</span>需求分析</h2><p class=\"stage-intro\">先确认用户在哪一步受阻，并写下可以验证的结果。</p><div class=\"notebook-grid\"><article class=\"notebook-card\"><h3>用户与问题</h3><p class=\"notebook-hint\">谁在什么情况下遇到问题？目前用什么办法解决？</p><p>极简番茄钟服务于准备开始工作的独立工作者。他们需要快速进入专注，并在工作与休息之间平稳切换。</p></article><article class=\"notebook-card\"><h3>MVP 与验收</h3><p class=\"notebook-hint\">哪一条流程必须完整？怎样观察到它成功？</p><p>首版覆盖开始、暂停、继续和工作结束。验收可以观察首次使用的人能否直接开始计时，并在计时结束时识别下一状态。</p></article></div><div class=\"framework-btns\"><button class=\"btn dark\" data-jump=\"requirements\">填写产品需求</button><button class=\"btn\" data-jump=\"course\">查看课程笔记</button></div></div></section>\n<section class=\"stage\" data-page=\"journey\"><div class=\"editor-card notebook-page\"><p class=\"notebook-kicker\">补充方法论</p><h2 class=\"stage-title\"><span class=\"notebook-number\">02</span>场景与旅程</h2><p class=\"stage-intro\">把时间、地点、设备和当时的情绪，写成一条可走通的路径。</p><div class=\"notebook-grid\"><article class=\"notebook-card\"><h3>使用场景</h3><p class=\"notebook-hint\">触发是什么？环境如何限制操作和反馈？</p><p>课程案例包括一个新标签页、全屏或半屏、咖啡馆或深夜房间。可以据此检查小窗口里的可读性，以及声音反馈关闭后的状态提示。</p></article><article class=\"notebook-card\"><h3>进入、使用、离开</h3><p class=\"notebook-hint\">每一步的用户动作、系统反馈和情绪分别是什么？</p><p>进入时看到可开始的默认状态；使用中从计时显示与按钮文案确认进度；结束时识别阶段变化。补充暂停、刷新和静音时的行为。</p></article></div><div class=\"framework-btns\"><button class=\"btn dark\" data-jump=\"requirements\">填写场景与旅程</button><button class=\"btn\" data-jump=\"course\">查看课程笔记</button></div></div></section>\n<section class=\"stage\" data-page=\"page-design\"><div class=\"editor-card notebook-page\"><p class=\"notebook-kicker\">补充方法论</p><h2 class=\"stage-title\"><span class=\"notebook-number\">03</span>页面设计</h2><p class=\"stage-intro\">用页面目标、主要操作和状态，描述可以实现的界面。</p><div class=\"notebook-grid\"><article class=\"notebook-card\"><h3>布局与操作</h3><p class=\"notebook-hint\">用户第一眼看到什么？当前最重要的操作是什么？</p><p>番茄钟的计时数字居主位，主按钮随状态切换为「开始 / 暂停 / 继续」，重置保持次级。</p></article><article class=\"notebook-card\"><h3>状态与反馈</h3><p class=\"notebook-hint\">页面有哪些状态？每种状态怎样呈现、怎样退出？</p><p>逐个定义待开始、计时、暂停、结束。为状态切换指定文案、视觉反馈和键盘操作，再检查静音与减少动效时的体验。</p></article></div><div class=\"framework-btns\"><button class=\"btn dark\" data-jump=\"fields\">填写设计与交互</button><button class=\"btn\" data-jump=\"course\">查看课程笔记</button></div></div></section>\n<section class=\"stage\" data-page=\"methods\"><div class=\"editor-card notebook-page\"><p class=\"notebook-kicker\">补充方法论</p><h2 class=\"stage-title\"><span class=\"notebook-number\">04</span>方法论笔记</h2><p class=\"stage-intro\">把课程里的设计判断转成可执行、可验收的开发任务。</p><div class=\"notebook-grid\"><article class=\"notebook-card\"><h3>从感受推到规则</h3><p class=\"notebook-hint\">希望用户怎样感受？哪一项界面决策体现这种感受？</p><p>把「安静」具体化为稳定布局、清晰的主操作和低干扰反馈，再用开始、暂停、结束三个状态检查是否一致。</p></article><article class=\"notebook-card\"><h3>用样例和验收约束 Prompt</h3><p class=\"notebook-hint\">输入、操作、可观察结果分别是什么？哪些假设需确认？</p><p>例如写明「从暂停点击继续，剩余时间接着倒数」。将尚未决定的刷新恢复、默认时长和浏览器兼容范围记录为待确认项。</p></article></div><div class=\"framework-btns\"><button class=\"btn dark\" data-jump=\"build\">填写构建与验收</button><button class=\"btn\" data-jump=\"course\">查看课程笔记</button></div></div></section>\n<section class=\"stage\" data-page=\"course\"><div class=\"editor-card notebook-page\"><p class=\"notebook-kicker\">课程内容 · 既有截图整理</p><h2 class=\"stage-title\">课程笔记</h2><p class=\"stage-intro\">收录原项目对 12 张截图的整理，包含五层设计考量、极简番茄钟案例和风格对照表。对照表里曾标注模糊的文字仍待原图核对。</p><div id=\"notebook-course-content\"></div></div></section>");
 newSection('overview',`<div class="editor-card"><div class="eyebrow">START HERE / 设计与构建工作台</div><h2 class="stage-title">把模糊想法，变成可执行的 Prompt.</h2><p class="stage-intro">这是一个会陪你逐步拆解产品需求的笔记本。从问题和用户开始，再设计交互、视觉、工程与验证。你可以跳过暂时未知的问题，稍后再回来补充。</p><div class="question-list"><div class="question"><b>01</b><span>先进入「P13 提示词助手」，梳理产品想法和关键澄清问题。</span></div><div class="question"><b>02</b><span>通过「产品需求解析」和 VCP 框架，填写每个阶段的设计决策。</span></div><div class="question"><b>03</b><span>在「风格索引」挑选视觉风格，并编辑或复制专属风格 Prompt。</span></div><div class="question"><b>04</b><span>最后到「整合所有 Prompt」检查并复制完整需求交给 Codex、Claude Code 或其他工具。</span></div></div><div class="framework-btns"><button class="btn dark" data-jump="consultant">开始梳理产品 →</button><button class="btn" data-jump="all">查看完整 Prompt</button></div></div><div class="editor-card"><h3>知识来源状态</h3><p>已纳入：最初 7 种风格、VCP 基础五段式、详细五层结构、重新上传的 P13 提示词助手。此前尝试上传的 P1–P12 未成功读取，仍待补入；本工作台的 SOP / Build 建议是可编辑的补充模板，而非对未读取页面的还原。</p></div>`);
+newSection('single-page', `<div class="editor-card"><h2 class="stage-title">单页 VCP Prompt</h2>
+<p class="stage-intro">只填写本轮要生成的页面内容。</p><div id="singlePageFields" class="builder-grid"></div>
+<div class="label">实时预览</div><div id="singlePageOutput" class="builder-output"></div>
+<div class="framework-btns"><button id="copySinglePage" class="btn dark" type="button">复制单页 Prompt</button></div></div>`);
 newSection('consultant',`<div class="editor-card"><div class="eyebrow">P13 / PROMPT CONSULTANT</div><h2 class="stage-title">用提示词创建提示词</h2><p class="stage-intro">原图的核心思想：让 AI 先作为专业顾问判断需求是否足够，再提出最多五个澄清问题；即使信息不足，也能在合理假设下继续生成可交付的开发 Prompt。</p><h3>五个优先澄清问题</h3><div class="question-list"><div class="question"><b>01</b>产品目标用户是谁？</div><div class="question"><b>02</b>这个产品解决什么具体问题？</div><div class="question"><b>03</b>用户完成任务的核心流程是什么？</div><div class="question"><b>04</b>是否需要 AI 能力？</div><div class="question"><b>05</b>希望做什么视觉风格或参考产品？</div></div><p class="muted-note">P13 输出应覆盖：需求理解、产品定位、MVP 范围、页面结构、功能模块、用户流程、AI 能力逻辑、数据结构、技术栈、UI 风格，以及可交付给开发工具的最终 Prompt。</p></div><div class="editor-card"><h3>你的产品想法</h3><p>先随意描述想法，不需要完整。你可以在下方回答五个问题，实时预览会将答案合并进顾问指令。</p><label class="field" for="ideaInput">原始想法</label><textarea class="form-control textarea" id="ideaInput" rows="4" placeholder="例如：想做一个匿名作品集平台，隐藏敏感信息并记录作品上传时间…"></textarea><div id="consultantFields" class="builder-grid"></div><div class="label">CONSULTANT PROMPT / 实时预览</div><div id="consultantOutput" class="builder-output"></div><div class="framework-btns"><button class="btn dark" id="copyConsultant">复制顾问 Prompt</button><button class="btn" data-jump="requirements">继续拆解需求 →</button></div></div>`);
 newSection('requirements',`<div class="editor-card"><div class="eyebrow">DISCOVERY / PRODUCT REQUIREMENTS</div><h2 class="stage-title">产品需求解析</h2><p class="stage-intro">这些考量帮助你把一个 idea 变成可测试的 MVP。暂时不知道的内容可以留空，不会阻止后续输出。</p><div id="requirementFields" class="builder-grid"></div><div class="label">PRODUCT BRIEF / 实时预览</div><div class="builder-output" id="requirementOutput"></div><div class="framework-btns"><button class="btn dark" id="copyRequirements">复制产品需求</button><button class="btn" data-jump="framework">继续 VCP 框架 →</button></div></div>`);
 let frameworkStage=newSection('framework','');frameworkStage.append(framework);let fieldsStage=newSection('fields',`<div class="editor-card"><div class="eyebrow">DESIGN DETAILS / 五层结构</div><h2 class="stage-title">设计细节与体验质量</h2><p class="stage-intro">在这里逐层细化产品、交互、内容、工程、参考系；这些输入与 VCP 基础字段共享同一份草稿。</p><div id="detailFieldContainer"></div></div>`);let buildStage=newSection('build',`<div class="editor-card"><div class="eyebrow">SOP / BUILD / VERIFY</div><h2 class="stage-title">从需求到交付</h2><p class="stage-intro">建议工作流（补充模板）：明确范围 → 搭建 → 检查 → 迭代 → 交付。为每步留下可验证的要求，避免仅凭视觉完成度判断项目是否可用。</p><div id="buildFields" class="builder-grid"></div><div class="label">BUILD SOP / 实时预览</div><div id="buildOutput" class="builder-output"></div><div class="framework-btns"><button class="btn dark" id="copyBuild">复制构建 SOP</button><button class="btn" data-jump="all">汇总全部 →</button></div></div>`);let stylesStage=newSection('styles',`<h2 class="stage-title">视觉风格索引</h2><p class="stage-intro">参考预设、自由编辑风格提示词，并选择一个主风格用于综合 Prompt。下方的编辑与复制按钮保留原有功能。</p><div class="editor-card"><div class="select-style-row"><label for="styleChoice"><b>项目主风格</b></label><select id="styleChoice" class="form-control"></select><button class="btn" id="useStyle">将风格 Prompt 填入 Vibe</button></div><p class="muted-note">选择只会更新你的主风格偏好；点击填入会替换 VCP 中「视觉风格」字段，请留意已有内容。</p></div>`);stylesStage.append(toolbar,layout);let allStage=newSection('all',`<div class="editor-card"><div class="eyebrow">SINGLE SOURCE OF TRUTH / MASTER PROMPT</div><h2 class="stage-title">整合所有 Prompt</h2><p class="stage-intro">自动汇总顾问说明、产品需求、基础结构、五层设计考量、构建 SOP 与选定风格。空白项会跳过；复制的是当前预览中的完整文本。</p><div id="allOutput" class="complete-output"></div><div class="framework-btns"><button class="btn dark" id="copyAll">复制完整整合 Prompt</button><button class="btn" id="clearAll">清空所有输入</button><button class="btn" id="exportAll">导出 JSON 备份</button></div></div>`);notice.remove();main.after(notice);
 const detailed=['product','interaction','content','engineering','references'];const originalFields=[...document.querySelectorAll('#promptFields [data-field]')];const detailsContainer=$('detailFieldContainer');const existingPromptFields=$('promptFields');const originalBuilder=framework.querySelector('.builder');for(const key of detailed){const el=originalFields.find(x=>x.dataset.field===key);if(el){const label=el.closest('label');detailsContainer.append(label)}}const baseFields=['what','vibe','stack','features','constraints'];for(const key of baseFields){const el=originalFields.find(x=>x.dataset.field===key);if(el)existingPromptFields.append(el.closest('label'))}const detailedPreview=document.createElement('div');detailedPreview.className='builder-output';detailedPreview.id='detailPreview';detailsContainer.after(detailedPreview);const detailCopy=document.createElement('button');detailCopy.className='btn dark';detailCopy.textContent='复制五层设计 Prompt';detailedPreview.after(detailCopy);
-const consultantQuestions=[['target','目标用户是谁？','如：新手独立设计师 / 创业者'],['problem','解决什么具体问题？','用户遇到的阻碍及现有替代方案'],['flow','核心流程是什么？','从进入产品到完成任务'],['ai','是否需要 AI 能力？','需要做什么、何时触发、失败如何处理'],['visual','偏好的视觉风格或参考产品？','风格词、参考案例、想避开的设计']];const requirementQuestions=[['positioning','产品定位','一句话价值主张与差异化'],['scenario','使用场景与触发时机','谁在何时何地为什么需要'],['success','成功指标与验证方式','怎样知道 MVP 有价值'],['mvp','MVP 范围与非目标','必须有 / 暂缓 / 不做'],['pages','页面结构','主要页面及页面间关系'],['modules','功能模块与规则','核心功能、权限与特殊情况'],['journey','用户流程与异常路径','主路径、取消、失败、回退'],['aiLogic','AI 能力与人工兜底','输入输出、边界、审核与纠错'],['data','数据结构与隐私','核心对象、字段、数据最小化']];const buildQuestions=[['scope','01 · 范围与准备','确认技术偏好、样例数据、验收标准'],['implementation','02 · 构建顺序','先完成主路径，再完善边界与交互'],['verification','03 · 测试与验收','功能、交互、移动端、无障碍、异常状态'],['iteration','04 · 迭代机制','发现问题、记录证据、调整优先级'],['delivery','05 · 交付与维护','运行方式、依赖、已知限制、后续计划']];
-function makeFields(container,data,prefix){container.innerHTML=data.map(([key,label,hint])=>`<label>${label}<textarea class="form-control" data-v3="${prefix}.${key}" placeholder="${hint}"></textarea></label>`).join('')}makeFields($('consultantFields'),consultantQuestions,'consultant');makeFields($('requirementFields'),requirementQuestions,'requirements');makeFields($('buildFields'),buildQuestions,'build');const key='vibe-notebook-v3';let state={};try{state=JSON.parse(localStorage.getItem(key))||{}}catch{}let styleID=state.styleID||'';const extraInputs=[...document.querySelectorAll('[data-v3]'),$('ideaInput')];extraInputs.forEach(el=>{const k=el.dataset.v3||'idea';el.value=typeof state[k]==='string'?state[k]:'';el.addEventListener('input',update)});const escaped=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&quot;'}[c]));const read=(prefix,list)=>list.map(([k,label])=>[label,document.querySelector(`[data-v3="${prefix}.${k}"]`)?.value.trim()||'']).filter(x=>x[1]).map(x=>'### '+x[0]+'\n'+x[1]).join('\n\n');const section=(title,content)=>content.trim()?'# '+title+'\n'+content.trim():'';const consultantMeta=`你是一个专业的 Vibe Coding Prompt Consultant。你的任务是帮助用户把产品想法转化为高质量 AI Coding 开发提示词。\n\n在用户输入想法后，请先判断信息是否足够。信息不足时，最多追问 5 个问题；问题必须围绕：1. 目标用户是谁？2. 产品解决什么具体问题？3. 核心用户流程是什么？4. 是否需要 AI 能力？5. 偏好的视觉风格或参考产品？\n\n如果用户不想回答，或信息仍不足，请在明确标注「假设」和「待确认」的前提下继续生成。最终输出必须包含：需求理解、产品定位、MVP 范围、页面结构、功能模块、用户流程、AI 能力逻辑、数据结构、技术栈、UI 风格、最终可复制的 Vibe Coding Prompt。最终 Prompt 应能直接交给 Cursor、Codex、Claude Code、Windsurf 或 v0 使用。`;let allText='';function buildConsultant(){const idea=$('ideaInput').value.trim();const answers=read('consultant',consultantQuestions);return consultantMeta+(idea?'\n\n## 用户原始想法\n'+idea:'')+(answers?'\n\n## 已确认信息\n'+answers:'')};function buildVCP(){return originalFields.filter(x=>x.value.trim()).map(x=>'### '+x.closest('label').textContent.trim()+'\n'+x.value.trim()).join('\n\n')}function readStyleList(){const options=$('nav').querySelectorAll('[data-filter]');return [...options].filter(x=>x.dataset.filter!=='all').map(x=>({id:x.dataset.filter,name:x.textContent.trim().replace(/^\d+/,'').trim()}))}function updateStyles(){const select=$('styleChoice');const previous=select.value||styleID;const list=readStyleList();select.innerHTML='<option value="">暂未选择</option>'+list.map(x=>`<option value="${escaped(x.id)}">${escaped(x.name)}</option>`).join('');select.value=list.some(x=>x.id===previous)?previous:'';styleID=select.value}function promptForStyle(id){const button=[...$('cards').querySelectorAll('button[data-copy]')].find(x=>x.dataset.copy===id);return button?.closest('.card-body')?.querySelector('.prompt')?.textContent?.trim()||''}function refreshStyle(){const current=styleID;if(!current)return '';const originalSearch=$('search').value;const filterAll=$('nav').querySelector('[data-filter="all"]');filterAll?.click();$('search').value='';$('search').dispatchEvent(new Event('input'));const p=promptForStyle(current);$('search').value=originalSearch;$('search').dispatchEvent(new Event('input'));return p}function currentStyleText(){return styleID?refreshStyle():''}
-function update(){state=Object.fromEntries(extraInputs.map(el=>[el.dataset.v3||'idea',el.value]));state.styleID=styleID;try{localStorage.setItem(key,JSON.stringify(state))}catch{}const cons=buildConsultant();const req=read('requirements',requirementQuestions);const build=read('build',buildQuestions);const details=originalFields.filter(x=>detailed.includes(x.dataset.field)&&x.value.trim()).map(x=>'### '+x.closest('label').textContent.trim()+'\n'+x.value.trim()).join('\n\n');$('consultantOutput').textContent=cons;$('requirementOutput').textContent=req||'逐项填写产品需求后，将在这里实时预览。';$('buildOutput').textContent=build||'填写构建步骤后，将在这里实时预览。';$('detailPreview').textContent=details||'填写五层考量后，将在这里实时预览。';allText=[section('P13 · 提示词顾问与需求澄清',cons),section('产品定位与需求解析',req),section('VCP 结构与设计层面',buildVCP()),section('选定视觉风格',styleID?('风格：'+$('styleChoice').selectedOptions[0]?.textContent+'\n'+currentStyleText()):''),section('构建 SOP 与验收',build)].filter(Boolean).join('\n\n---\n\n');$('allOutput').textContent=allText}function show(page){document.querySelectorAll('.stage').forEach(x=>x.classList.toggle('active',x.dataset.page===page));document.querySelectorAll('.tree-link').forEach(x=>x.classList.toggle('selected',x.dataset.page===page));if(page==='styles')updateStyles();if(page==='all')update();window.scrollTo({top:0,behavior:'smooth'});try{sessionStorage.setItem('vibe-notebook-page',page)}catch{}}
+const consultantQuestions=[['target','目标用户是谁？','如：新手独立设计师 / 创业者'],['problem','解决什么具体问题？','用户遇到的阻碍及现有替代方案'],['flow','核心流程是什么？','从进入产品到完成任务'],['ai','是否需要 AI 能力？','需要做什么、何时触发、失败如何处理'],['visual','偏好的视觉风格或参考产品？','风格词、参考案例、想避开的设计']];const requirementQuestions=[['positioning','产品定位','一句话价值主张与差异化'],['scenario','使用场景与触发时机','谁在何时何地为什么需要'],['success','成功指标与验证方式','怎样知道 MVP 有价值'],['mvp','MVP 范围与非目标','必须有 / 暂缓 / 不做'],['pages','页面结构','主要页面及页面间关系'],['modules','功能模块与规则','核心功能、权限与特殊情况'],['journey','用户流程与异常路径','主路径、取消、失败、回退'],['aiLogic','AI 能力与人工兜底','输入输出、边界、审核与纠错'],['data','数据结构与隐私','核心对象、字段、数据最小化']];requirementQuestions.splice(1, 0,
+  ['alternatives','当前替代方案（可选）','用户目前怎么做？哪一步仍受阻？'],
+  ['evidence','已观察的证据（可选）','记录实际行为、证据来源和观察范围。'],
+  ['hypotheses','待验证的假设（可选）','还缺哪些证据？下一步怎样验证？']
+);
+const singlePageQuestions = [
+  ['purpose','01 · 目的','用户进入这一页后应理解或完成什么？'],
+  ['features','02 · 功能','这一页需要支持哪些任务？'],
+  ['information','03 · 信息','哪些信息必须显示？它们的来源和优先级是什么？'],
+  ['interaction','04 · 交互','写清触发方式、反馈和下一步。悬浮菜单要考虑鼠标移入、键盘和触屏。'],
+  ['interactionReference','交互参考（可选）','记录参考来源、它解决的问题，以及本页计划借鉴的行为，例如菜单在指针斜向移入子项时保持打开。'],
+  ['design','05 · 设计','说明视觉层级、设备范围与无障碍要求。'],
+  ['acceptance','验收条件（可选）','从使用场景出发，写出可观察的验收结果。']
+];
+const buildQuestions=[['scope','01 · 范围与准备','确认技术偏好、样例数据、验收标准'],['implementation','02 · 构建顺序','先完成主路径，再完善边界与交互'],['verification','03 · 测试与验收','功能、交互、移动端、无障碍、异常状态'],['iteration','04 · 迭代机制','发现问题、记录证据、调整优先级'],['delivery','05 · 交付与维护','运行方式、依赖、已知限制、后续计划']];
+function makeFields(container,data,prefix){container.innerHTML=data.map(([key,label,hint])=>`<label>${label}<textarea class="form-control" data-v3="${prefix}.${key}" placeholder="${hint}"></textarea></label>`).join('')}makeFields($('consultantFields'),consultantQuestions,'consultant');makeFields($('requirementFields'),requirementQuestions,'requirements');
+buildQuestions.splice(3, 0, [
+  'interactionChecks',
+  '交互验证（可选）',
+  'Demo：主操作是否能完成、反馈是否清楚？迭代：记录误操作或中断，并复测。菜单可检查斜向移入、键盘关闭和触屏；动效检查是否遮挡内容、延迟操作或可减少。'
+]);
+makeFields($('buildFields'),buildQuestions,'build');
+makeFields($('singlePageFields'),singlePageQuestions,'singlePage');
+const key='vibe-notebook-v3';let state={};try{state=JSON.parse(localStorage.getItem(key))||{}}catch{}let styleID=state.styleID||'';const extraInputs=[...document.querySelectorAll('[data-v3]'),$('ideaInput')];extraInputs.forEach(el=>{const k=el.dataset.v3||'idea';el.value=typeof state[k]==='string'?state[k]:'';el.addEventListener('input',update)});const escaped=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&quot;'}[c]));const read=(prefix,list)=>list.map(([k,label])=>[label,document.querySelector(`[data-v3="${prefix}.${k}"]`)?.value.trim()||'']).filter(x=>x[1]).map(x=>'### '+x[0]+'\n'+x[1]).join('\n\n');const section=(title,content)=>content.trim()?'# '+title+'\n'+content.trim():'';const consultantMeta=`你是一个专业的 Vibe Coding Prompt Consultant。你的任务是帮助用户把产品想法转化为高质量 AI Coding 开发提示词。\n\n在用户输入想法后，请先判断信息是否足够。信息不足时，最多追问 5 个问题；问题必须围绕：1. 目标用户是谁？2. 产品解决什么具体问题？3. 核心用户流程是什么？4. 是否需要 AI 能力？5. 偏好的视觉风格或参考产品？\n\n如果用户不想回答，或信息仍不足，请在明确标注「假设」和「待确认」的前提下继续生成。最终输出必须包含：需求理解、产品定位、MVP 范围、页面结构、功能模块、用户流程、AI 能力逻辑、数据结构、技术栈、UI 风格、最终可复制的 Vibe Coding Prompt。最终 Prompt 应能直接交给 Cursor、Codex、Claude Code、Windsurf 或 v0 使用。`;let allText='';function buildConsultant(){const idea=$('ideaInput').value.trim();const answers=read('consultant',consultantQuestions);return consultantMeta+(idea?'\n\n## 用户原始想法\n'+idea:'')+(answers?'\n\n## 已确认信息\n'+answers:'')};function buildVCP(){return originalFields.filter(x=>x.value.trim()).map(x=>'### '+x.closest('label').textContent.trim()+'\n'+x.value.trim()).join('\n\n')}function readStyleList(){const options=$('nav').querySelectorAll('[data-filter]');return [...options].filter(x=>x.dataset.filter!=='all').map(x=>({id:x.dataset.filter,name:x.textContent.trim().replace(/^\d+/,'').trim()}))}function updateStyles(){const select=$('styleChoice');const previous=select.value||styleID;const list=readStyleList();select.innerHTML='<option value="">暂未选择</option>'+list.map(x=>`<option value="${escaped(x.id)}">${escaped(x.name)}</option>`).join('');select.value=list.some(x=>x.id===previous)?previous:'';styleID=select.value}function promptForStyle(id){const button=[...$('cards').querySelectorAll('button[data-copy]')].find(x=>x.dataset.copy===id);return button?.closest('.card-body')?.querySelector('.prompt')?.textContent?.trim()||''}function refreshStyle(){const current=styleID;if(!current)return '';const originalSearch=$('search').value;const filterAll=$('nav').querySelector('[data-filter="all"]');filterAll?.click();$('search').value='';$('search').dispatchEvent(new Event('input'));const p=promptForStyle(current);$('search').value=originalSearch;$('search').dispatchEvent(new Event('input'));return p}function currentStyleText(){return styleID?refreshStyle():''}
+function update(){state=Object.fromEntries(extraInputs.map(el=>[el.dataset.v3||'idea',el.value]));state.styleID=styleID;try{localStorage.setItem(key,JSON.stringify(state))}catch{}const cons=buildConsultant();const req=read('requirements',requirementQuestions);const build=read('build',buildQuestions);
+const singlePage=read('singlePage',singlePageQuestions);
+$('singlePageOutput').textContent=singlePage||'填写页面内容后，将在这里生成单页 Prompt。';
+$('copySinglePage').disabled=!singlePage;
+const details=originalFields.filter(x=>detailed.includes(x.dataset.field)&&x.value.trim()).map(x=>'### '+x.closest('label').textContent.trim()+'\n'+x.value.trim()).join('\n\n');$('consultantOutput').textContent=cons;$('requirementOutput').textContent=req||'逐项填写产品需求后，将在这里实时预览。';$('buildOutput').textContent=build||'填写构建步骤后，将在这里实时预览。';$('detailPreview').textContent=details||'填写五层考量后，将在这里实时预览。';allText=[section('P13 · 提示词顾问与需求澄清',cons),section('产品定位与需求解析',req),section('VCP 结构与设计层面',buildVCP()),section('单页 VCP Prompt',singlePage),section('选定视觉风格',styleID?('风格：'+$('styleChoice').selectedOptions[0]?.textContent+'\n'+currentStyleText()):''),section('构建 SOP 与验收',build)].filter(Boolean).join('\n\n---\n\n');$('allOutput').textContent=allText}function show(page){document.querySelectorAll('.stage').forEach(x=>x.classList.toggle('active',x.dataset.page===page));document.querySelectorAll('.tree-link').forEach(x=>x.classList.toggle('selected',x.dataset.page===page));if(page==='styles')updateStyles();if(page==='all')update();window.scrollTo({top:0,behavior:'smooth'});try{sessionStorage.setItem('vibe-notebook-page',page)}catch{}}
 $('treeNav').addEventListener('click',e=>{const b=e.target.closest('[data-page]');if(b)show(b.dataset.page)});document.addEventListener('click',e=>{const b=e.target.closest('[data-jump]');if(b)show(b.dataset.jump)});$('styleChoice').addEventListener('change',e=>{styleID=e.target.value;update()});$('useStyle').addEventListener('click',()=>{const p=currentStyleText();if(!p){alert('请先选择一个风格');return}const input=originalFields.find(x=>x.dataset.field==='vibe');if(input.value.trim()&&!confirm('替换已有视觉风格输入？'))return;input.value=p;input.dispatchEvent(new Event('input',{bubbles:true}));update();show('framework')});
-async function copy(text,b){if(!text.trim()){alert('请先填写内容');return}try{await navigator.clipboard.writeText(text);const prev=b.textContent;b.textContent='✓ 已复制';setTimeout(()=>b.textContent=prev,1400)}catch{window.prompt('请复制以下文本：',text)}}$('copyConsultant').addEventListener('click',e=>copy(buildConsultant(),e.target));$('copyRequirements').addEventListener('click',e=>copy(read('requirements',requirementQuestions),e.target));$('copyBuild').addEventListener('click',e=>copy(read('build',buildQuestions),e.target));detailCopy.addEventListener('click',e=>copy($('detailPreview').textContent,e.target));$('copyAll').addEventListener('click',e=>{update();copy(allText,e.target)});$('clearAll').addEventListener('click',()=>{if(!confirm('确定清空所有已填写内容？风格预设不会删除。请先导出备份。'))return;extraInputs.forEach(el=>{el.value=''});originalFields.forEach(el=>{el.value='';el.dispatchEvent(new Event('input'))});styleID='';$('styleChoice').value='';update()});
+async function copy(text,b){if(!text.trim()){alert('请先填写内容');return}try{await navigator.clipboard.writeText(text);const prev=b.textContent;b.textContent='✓ 已复制';setTimeout(()=>b.textContent=prev,1400)}catch{window.prompt('请复制以下文本：',text)}}$('copyConsultant').addEventListener('click',e=>copy(buildConsultant(),e.target));$('copySinglePage').addEventListener('click',e=>copy(read('singlePage',singlePageQuestions),e.currentTarget));
+$('copyRequirements').addEventListener('click',e=>copy(read('requirements',requirementQuestions),e.target));$('copyBuild').addEventListener('click',e=>copy(read('build',buildQuestions),e.target));detailCopy.addEventListener('click',e=>copy($('detailPreview').textContent,e.target));$('copyAll').addEventListener('click',e=>{update();copy(allText,e.target)});$('clearAll').addEventListener('click',()=>{if(!confirm('确定清空所有已填写内容？风格预设不会删除。请先导出备份。'))return;extraInputs.forEach(el=>{el.value=''});originalFields.forEach(el=>{el.value='';el.dispatchEvent(new Event('input'))});styleID='';$('styleChoice').value='';update()});
 function exportV3(){return{format:'vibe-design-notebook-v3',version:3,exportedAt:new Date().toISOString(),styles:window.vibeStylesExport?.()||[],framework:window.vibeFrameworkExport?.()||{},workspace:state}}window.vibeNotebookV3Export=exportV3;function download(json){const url=URL.createObjectURL(new Blob([JSON.stringify(json,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='vibe-coding-notebook-v3.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}$('exportAll').addEventListener('click',()=>download(exportV3()));
 // Wrap original v2 backup to retain its style array, while extending it with V3 state.
 document.getElementById('exportBtn').addEventListener('click',e=>{e.stopImmediatePropagation();download(exportV3())},true);const newImport=document.createElement('input');newImport.type='file';newImport.accept='.json,application/json';newImport.hidden=true;document.body.append(newImport);$('importBtn').addEventListener('click',e=>{e.stopImmediatePropagation();newImport.click()},true);newImport.addEventListener('change',async e=>{const file=e.target.files?.[0];if(!file)return;try{if(file.size>2e6)throw Error('文件过大');const data=JSON.parse(await file.text());if(!Array.isArray(data.styles))throw Error('缺少风格数据');if(!confirm('导入将覆盖当前草稿和风格，建议先备份。继续？'))return;if(data.format==='vibe-design-notebook-v3'){localStorage.setItem('vibe-design-notebook-v1',JSON.stringify(data.styles));localStorage.setItem('vibe-design-framework-v1',JSON.stringify(data.framework||{}));localStorage.setItem(key,JSON.stringify(data.workspace||{}));location.reload()}else if(data.format==='vibe-design-notebook'){localStorage.setItem('vibe-design-notebook-v1',JSON.stringify(data.styles));localStorage.setItem('vibe-design-framework-v1',JSON.stringify(data.framework||{}));location.reload()}else throw Error('不支持的备份格式')}catch(err){alert('导入失败：'+err.message)}finally{newImport.value=''}});
@@ -84,15 +118,582 @@ const overview=stage('overview');const oldStatus=overview.querySelectorAll('.edi
 </script>
 <style>
 /* V4.1 — persistent field guidance beneath each label */
-#promptFields label,#detailFieldContainer label,#consultantFields label,#requirementFields label,#buildFields label{display:flex!important;flex-direction:column;align-items:stretch;gap:0;line-height:1.5!important}
-#promptFields label::before,#detailFieldContainer label::before,#consultantFields label::before,#requirementFields label::before,#buildFields label::before{content:attr(data-guidance);display:block;order:2;color:#8795a8;font-size:11px;font-weight:400;line-height:1.65;margin:7px 0 12px;min-height:0}
-#promptFields label textarea,#detailFieldContainer label textarea,#consultantFields label textarea,#requirementFields label textarea,#buildFields label textarea{order:3;margin-top:0!important}
+#promptFields label,#detailFieldContainer label,#consultantFields label,#requirementFields label,#buildFields label,#singlePageFields label{display:flex!important;flex-direction:column;align-items:stretch;gap:0;line-height:1.5!important}
+#promptFields label::before,#detailFieldContainer label::before,#consultantFields label::before,#requirementFields label::before,#buildFields label::before,#singlePageFields label::before{content:attr(data-guidance);display:block;order:2;color:#8795a8;font-size:11px;font-weight:400;line-height:1.65;margin:7px 0 12px;min-height:0}
+#promptFields label textarea,#detailFieldContainer label textarea,#consultantFields label textarea,#requirementFields label textarea,#buildFields label textarea,#singlePageFields label textarea{order:3;margin-top:0!important}
 .field-help{font-size:11px;line-height:1.65;color:#8795a8;margin:7px 0 12px}
 </style>
 <script>
-(()=>{'use strict';const hints={what:'想构建什么产品？要解决的核心问题是什么？',vibe:'参考视觉风格、颜色、字体、质感与情绪氛围。',stack:'目标平台、开发框架或技术偏好；如果不确定，可以留空。',features:'核心功能、关键操作和必要的用户反馈。',constraints:'不希望出现的设计、兼容性要求、隐私与使用边界。',product:'用户画像、使用场景、情绪旅程。',interaction:'动效语言、交互密度、反馈机制。',content:'文案语气、空状态设计。',engineering:'性能预期、扩展接口、错误处理与设备范围。',references:'竞品拆解、正向参考与反向参考。'};const fields=document.querySelectorAll('#promptFields label,#detailFieldContainer label,#consultantFields label,#requirementFields label,#buildFields label');fields.forEach(label=>{const input=label.querySelector('textarea');if(!input)return;const key=input.dataset.field;const hint=(key&&hints[key])||input.getAttribute('placeholder')||'';if(!hint)return;label.dataset.guidance=hint;input.placeholder='';input.setAttribute('aria-description',hint)});const idea=document.getElementById('ideaInput');if(idea){const guide=document.createElement('div');guide.className='field-help';guide.textContent='先用自己的话描述想法、目标用户或你观察到的问题，不需要一次写完整。';idea.before(guide);idea.placeholder=''}
+(()=>{'use strict';const hints={what:'想构建什么产品？要解决的核心问题是什么？',vibe:'参考视觉风格、颜色、字体、质感与情绪氛围。',stack:'目标平台、开发框架或技术偏好；如果不确定，可以留空。',features:'核心功能、关键操作和必要的用户反馈。',constraints:'不希望出现的设计、兼容性要求、隐私与使用边界。',product:'用户画像、使用场景、情绪旅程。',interaction:'动效语言、交互密度、反馈机制。',content:'文案语气、空状态设计。',engineering:'性能预期、扩展接口、错误处理与设备范围。',references:'竞品拆解、正向参考与反向参考。'};const fields=document.querySelectorAll('#promptFields label,#detailFieldContainer label,#consultantFields label,#requirementFields label,#buildFields label,#singlePageFields label');fields.forEach(label=>{const input=label.querySelector('textarea');if(!input)return;const key=input.dataset.field;const hint=(key&&hints[key])||input.getAttribute('placeholder')||'';if(!hint)return;label.dataset.guidance=hint;input.placeholder='';input.setAttribute('aria-description',hint)});const idea=document.getElementById('ideaInput');if(idea){const guide=document.createElement('div');guide.className='field-help';guide.textContent='先用自己的话描述想法、目标用户或你观察到的问题，不需要一次写完整。';idea.before(guide);idea.placeholder=''}
 })();
 </script>
 <script>
-(()=>{const heading=document.querySelector('.top h1');if(heading){heading.textContent='Prompt Generator 提示词生成器';heading.setAttribute('aria-label','Prompt Generator 提示词生成器')}const subtitle=document.querySelector('.top .subtitle');if(subtitle)subtitle.textContent='从需求梳理到视觉风格，逐步生成可交付的 Vibe Coding Prompt。';})();
-</script></body></html>
+(()=>{const heading=document.querySelector('.top h1');if(heading){heading.textContent='Vibe Coding Notebook';heading.setAttribute('aria-label','Vibe Coding Notebook')}const subtitle=document.querySelector('.top .subtitle');if(subtitle)subtitle.textContent='课程笔记、设计方法与 Prompt Generator 提示词生成器。';})();
+</script>
+<style>
+.notebook-generator{padding-top:14px;border-top:1px solid #cdd8e6}
+.notebook-page{padding:clamp(18px,3.7vw,42px)}
+.notebook-kicker,.notebook-hint{font-size:.875rem;color:#53677e}
+.notebook-page .stage-title{display:flex;align-items:center;gap:12px}
+.notebook-number{display:inline-grid;place-items:center;flex:none;width:2.2em;height:2.2em;border-radius:.75em;background:#dce7fa;color:#344e71;font-size:.8rem;font-variant-numeric:tabular-nums}
+[data-page="journey"] .notebook-number{background:#dceee7;color:#315c51}
+[data-page="page-design"] .notebook-number{background:#f4e5ef;color:#6a4666}
+[data-page="methods"] .notebook-number{background:#f6eacc;color:#614c24}
+.notebook-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.notebook-card{padding:18px 20px;background:#f6f9fd;border:1px solid #d7e1ed;border-radius:16px}
+.notebook-card h3{margin:0}
+.notebook-card p{margin:.5em 0 0}
+.notebook-page .framework-btns{margin-top:24px}
+.notebook-course-entry{margin:24px 0}
+.notebook-flow{display:flex;flex-wrap:wrap;gap:8px 24px;padding-inline-start:24px}
+.notebook-flow li::marker{color:#53677e;font-weight:700}
+.notebook-evidence{margin-top:16px}
+.notebook-evidence summary{cursor:pointer;font-weight:700}
+.notebook-evidence figure{margin:0}
+.notebook-evidence img{display:block;width:100%;height:auto;border-radius:12px}
+.notebook-evidence figcaption{margin-top:6px;color:#53677e;font-size:.875rem}
+.notebook-evidence .notebook-grid{margin-top:12px}
+.tool-navigation{grid-column:1/-1;margin-top:6px}
+.tool-navigation summary{cursor:pointer}
+.interaction-demo{position:relative;height:110px;margin:12px 0;overflow:hidden;border:1px solid #d7e1ed;border-radius:12px;background:#e9eef5}
+.interaction-demo span{position:absolute;display:grid;place-items:center}
+.demo-menu{height:152px;font-size:12px}
+.demo-menu span{display:block}
+.demo-menu-trigger,.demo-menu-panel{padding:5px 8px;background:#fff;border:1px solid #d7e1ed;border-radius:7px;box-shadow:0 3px 8px #35496818}
+.demo-edit{top:8px;left:8%;padding:2px 8px;border-radius:5px;background:#d4deec}
+.demo-menu-trigger{top:34px;left:8%;width:38%}
+.demo-menu-panel{top:83px;left:60%;width:34%;opacity:0}
+.demo-menu :is(b,i){display:block;font-style:normal;padding:2px 4px}
+.demo-menu b{background:#e5effa;border-radius:4px}
+.demo-corridor{inset:83px 39% 10px 41%;background:#b9d5ef;clip-path:polygon(0 0,100% 5%,100% 100%);opacity:0}
+.demo-pointer{left:25%;top:83px;color:#204775;text-shadow:0 0 2px white}
+.demo-bumper{left:47%;top:24px;width:30px;height:30px;border:3px solid #738aac;border-radius:50%}
+.demo-ball,.demo-coin{width:18px;height:18px;border-radius:50%;background:#f8c968;color:#633e06}
+.demo-ball{left:19%;bottom:16px}.demo-flipper{left:13%;bottom:8px;width:55px;height:7px;background:#6875ae;border-radius:8px}
+.demo-bear{left:40%;top:35px;background:#fff;border-radius:10px;padding:6px 8px}
+.demo-coin{left:47%;top:43px;opacity:0}
+.graphic-style-grid img{display:block;width:100%;aspect-ratio:3/4;object-fit:contain;border-radius:10px;background:#e9eef5;margin-top:10px}
+.graphic-style-grid textarea{display:block;width:100%;min-height:105px;margin:12px 0}
+.nav-branch{grid-column:1/-1}
+.nav-branch-row{display:grid;grid-template-columns:minmax(0,1fr) 34px;align-items:center}
+.nav-branch-toggle{border:0;border-radius:8px;background:transparent;color:#53677e;min-height:34px;cursor:pointer}
+.nav-branch-toggle:hover{background:#dce2eb}
+.nav-branch-toggle::before{content:'▸';display:inline-block}
+.nav-branch-toggle[aria-expanded="true"]::before{transform:rotate(90deg)}
+.nav-branch-children{margin-left:15px;border-left:1px solid #ccd7e4}
+.nav-branch-children .tree-link.indent{padding-left:15px}
+.journey-map{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
+.journey-map li{display:flex;align-items:center;gap:8px}
+.journey-map li:not(:last-child)::after{content:'→';color:#64788f}
+@media(max-width:680px){.notebook-grid{grid-template-columns:1fr}}
+</style>
+<template id="graphic-style-index">
+  <section class="editor-card">
+    <h2 class="stage-title">平面设计风格</h2>
+    <p class="stage-intro">同一角色与场景的八种处理方式，可作为插画、海报或页面视觉素材的参考。</p>
+    <div class="notebook-grid graphic-style-grid">
+    <article class="notebook-card">
+      <h3>01 · 复古像素</h3>
+      <a href="notes/assets/graphic-styles/01.png"><img src="notes/assets/graphic-styles/01.png" loading="lazy" alt="复古像素的课程参考截图"></a>
+      <p>可见的像素网格、阶梯边缘与离散色阶。</p>
+      <textarea class="form-control" readonly aria-label="复古像素提示词">用复古像素画表现主体，统一像素网格，使用有限色板和阶梯轮廓，以离散色阶表现阴影，保留清楚的剪影。</textarea>
+      <button type="button" class="btn" data-copy-graphic>复制提示词</button>
+    </article>
+    <article class="notebook-card">
+      <h3>02 · 蜡笔涂鸦</h3>
+      <a href="notes/assets/graphic-styles/02.png"><img src="notes/assets/graphic-styles/02.png" loading="lazy" alt="蜡笔涂鸦的课程参考截图"></a>
+      <p>蜡质颗粒、粗糙轮廓与不均匀的手绘填色。</p>
+      <textarea class="form-control" readonly aria-label="蜡笔涂鸦提示词">采用蜡笔涂鸦风，保留纸纹、蜡质颗粒和交叠短笔触，用不规则轮廓与手绘填色营造轻松的童趣。</textarea>
+      <button type="button" class="btn" data-copy-graphic>复制提示词</button>
+    </article>
+    <article class="notebook-card">
+      <h3>03 · 粉彩水粉</h3>
+      <a href="notes/assets/graphic-styles/03.png"><img src="notes/assets/graphic-styles/03.png" loading="lazy" alt="粉彩水粉的课程参考截图"></a>
+      <p>柔和粉彩、不透明色块与可见的画纸纹理。</p>
+      <textarea class="form-control" readonly aria-label="粉彩水粉提示词">使用粉彩水粉风，以柔和低对比色块塑形，叠加细微纸纹与干湿笔触，保留柔和边缘和清晰的前后景。</textarea>
+      <button type="button" class="btn" data-copy-graphic>复制提示词</button>
+    </article>
+    <article class="notebook-card">
+      <h3>04 · 梦核粘土</h3>
+      <a href="notes/assets/graphic-styles/04.png"><img src="notes/assets/graphic-styles/04.png" loading="lazy" alt="梦核粘土的课程参考截图"></a>
+      <p>圆润的手工塑形、哑光材质与微缩布景。</p>
+      <textarea class="form-control" readonly aria-label="梦核粘土提示词">采用梦核粘土风，用圆润造型、哑光手工痕迹和柔光制作微缩布景，配合轻微超现实元素营造梦境感。</textarea>
+      <button type="button" class="btn" data-copy-graphic>复制提示词</button>
+    </article>
+    <article class="notebook-card">
+      <h3>05 · 渐变喷绘</h3>
+      <a href="notes/assets/graphic-styles/05.png"><img src="notes/assets/graphic-styles/05.png" loading="lazy" alt="渐变喷绘的课程参考截图"></a>
+      <p>喷枪式柔边、连续渐变和细微颗粒。</p>
+      <textarea class="form-control" readonly aria-label="渐变喷绘提示词">使用渐变喷绘风，以相邻色相平滑过渡，在大色块边缘保留喷枪颗粒与柔边，用明暗渐变分出前后景。</textarea>
+      <button type="button" class="btn" data-copy-graphic>复制提示词</button>
+    </article>
+    <article class="notebook-card">
+      <h3>06 · 分层剪纸</h3>
+      <a href="notes/assets/graphic-styles/06.png"><img src="notes/assets/graphic-styles/06.png" loading="lazy" alt="分层剪纸的课程参考截图"></a>
+      <p>清晰的剪纸边缘、纸张叠放和浅投影。</p>
+      <textarea class="form-control" readonly aria-label="分层剪纸提示词">采用分层剪纸风，将主体与背景拆成多层纸片轮廓，以纸面纹理、边缘厚度和浅投影表现层次。</textarea>
+      <button type="button" class="btn" data-copy-graphic>复制提示词</button>
+    </article>
+    <article class="notebook-card">
+      <h3>07 · 珠光玻璃</h3>
+      <a href="notes/assets/graphic-styles/07.png"><img src="notes/assets/graphic-styles/07.png" loading="lazy" alt="珠光玻璃的课程参考截图"></a>
+      <p>虹彩折射、半透明厚边与点状高光。</p>
+      <textarea class="form-control" readonly aria-label="珠光玻璃提示词">使用珠光玻璃风，用半透明体块、虹彩折射、清晰的亮边和细小高光表现材质，保持主体轮廓可辨。</textarea>
+      <button type="button" class="btn" data-copy-graphic>复制提示词</button>
+    </article>
+    <article class="notebook-card">
+      <h3>08 · 孔版印刷</h3>
+      <a href="notes/assets/graphic-styles/08.png"><img src="notes/assets/graphic-styles/08.png" loading="lazy" alt="孔版印刷的课程参考截图"></a>
+      <p>有限套色、油墨颗粒和轻微套印错位。</p>
+      <textarea class="form-control" readonly aria-label="孔版印刷提示词">采用孔版印刷质感，限制主墨色数量，加入网点、油墨颗粒和轻微套印偏移，保留清晰的主体轮廓。</textarea>
+      <button type="button" class="btn" data-copy-graphic>复制提示词</button>
+    </article>
+    </div>
+  </section>
+</template>
+<template id="coach-assessment-lesson">
+  <article class="notebook-card notebook-course-entry">
+    <p class="notebook-kicker">课程笔记 · 两页入口之后</p>
+    <h3>答题页与雷达图结果页</h3>
+    <h4>答题页</h4>
+    <p>从介绍页点击「开始」进入。顶部用主色进度条显示「第 X 题 / 共 15 题」。题目区显示维度标签（示例「AI 基础认知」）、题干和四张纵向选项卡。底部提供「下一题」和「跳过本题」。答题时暂缓显示对错，避免影响后续作答。</p>
+    <p>课程先用 5 道贴近 AI PM 面试的模拟题展示交互，例如「在客服场景设计 AI 助手时，多轮上下文最适合用哪种方案？」。</p>
+    <h4>雷达图结果页</h4>
+    <p>完整流程答完 15 题后进入。本版使用模拟结果，顶部示例为「你的 AI PM 综合能力：72 分 · 中级水平」，中间为六轴雷达图，右侧每个维度列出名称、分数及 2–3 句具体诊断。六维模拟分数为 85 / 72 / 65 / 45 / 58 / 70。底部「开始你的学习计划」按钮暂未接后续流程。</p>
+    <p class="notebook-hint">补充分析 · 5 题演示和 15 题完整流程分别验收。示例总分与六维分数分别来自课件，计分规则待定。</p>
+    <p><a href="notes/ai-pm-coach-entry.md">查看完整案例与验收说明</a></p>
+    <details class="notebook-evidence">
+      <summary>查看两张课程截图</summary>
+      <div class="notebook-grid">
+        <figure><a href="notes/assets/ai-pm-coach/15.png"><img src="notes/assets/ai-pm-coach/15.png" loading="lazy" alt="答题页结构和五道模拟题要求"></a><figcaption>答题页</figcaption></figure>
+        <figure><a href="notes/assets/ai-pm-coach/16.png"><img src="notes/assets/ai-pm-coach/16.png" loading="lazy" alt="雷达图结果页和模拟分数要求"></a><figcaption>雷达图结果页</figcaption></figure>
+      </div>
+    </details>
+  </article>
+</template>
+<template id="coach-mvp-lesson">
+  <article class="notebook-card notebook-course-entry">
+    <p class="notebook-kicker">课程笔记 · 渐进式构建</p>
+    <h3>提示词约束、旅程功能与 MVP 取舍</h3>
+    <h4>按阶段调整提示词约束</h4>
+    <p>课程指出，明确的约束会压缩模型的自由发挥空间，通常让输出更可预期。Demo 和早期 MVP 由人确定核心功能与风格方向，留出探索空间。MVP 确定后细化按钮位置和页面布局。规模化时可把颜色约束写到色号，布局规格写到像素。</p>
+    <h4>AI PM Coach · 七步旅程及对应功能</h4>
+    <ol>
+      <li>进入页面 · 产品介绍、快速进入按钮。</li>
+      <li>测评介绍 · 详细介绍测评。</li>
+      <li>答题 · 题目展示、选项交互、答题进度。</li>
+      <li>测评结果 · 六维雷达图、总分。</li>
+      <li>诊断 · 诊断文字、推荐资源列表。</li>
+      <li>学习计划 · 计划内容。</li>
+      <li>复测 · 两次雷达图叠加、进步数据。</li>
+    </ol>
+    <h4>第一版 MVP · 课程的四档取舍</h4>
+    <ul>
+      <li><strong>必须做</strong> · 测评、雷达图、诊断、推荐。</li>
+      <li><strong>应该做</strong> · 登录、复测、答错本。</li>
+      <li><strong>可以做</strong> · 打卡、分享、社区。</li>
+      <li><strong>不要做</strong> · 题目讨论区、PK 模式、积分商城。</li>
+    </ul>
+    <p class="notebook-hint">补充分析 · 课件的「4–6 个必做功能」是案例的控范围经验，实际取舍取决于核心用户任务。完整 MVP 需要支持测评到诊断的路径，两页入口演示用来检查介绍和跳转。更明确的提示词仍需配合验收。</p>
+    <details class="notebook-evidence">
+      <summary>查看三张课程截图</summary>
+      <div class="notebook-grid">
+        <figure><a href="notes/assets/ai-pm-coach/12.png"><img src="notes/assets/ai-pm-coach/12.png" loading="lazy" alt="提示词约束的三个阶段"></a><figcaption>提示词的特点</figcaption></figure>
+        <figure><a href="notes/assets/ai-pm-coach/13.png"><img src="notes/assets/ai-pm-coach/13.png" loading="lazy" alt="完整用户旅程及各步功能"></a><figcaption>旅程与功能</figcaption></figure>
+        <figure><a href="notes/assets/ai-pm-coach/14.png"><img src="notes/assets/ai-pm-coach/14.png" loading="lazy" alt="第一版 MVP 的四档取舍"></a><figcaption>第一版 MVP 原则</figcaption></figure>
+      </div>
+    </details>
+  </article>
+</template>
+<template id="coach-visual-lesson">
+  <article class="notebook-card notebook-course-entry">
+    <p class="notebook-kicker">课程笔记 · 视觉方向</p>
+    <h3>从产品感受到视觉规格</h3>
+    <div class="compare-scroll"><table class="source-table">
+      <thead><tr><th scope="col">想传达的感觉</th><th scope="col">课程推荐的风格</th></tr></thead>
+      <tbody>
+        <tr><td>专业、可信、内容为王</td><td>极简主义</td></tr>
+        <tr><td>现代感、层次、科技感</td><td>玻璃态</td></tr>
+        <tr><td>柔软、温暖、亲近感</td><td>新拟物 / 有机</td></tr>
+        <tr><td>炫酷、未来、黑客</td><td>赛博朋克</td></tr>
+        <tr><td>态度、个性、反主流</td><td>布鲁塔主义</td></tr>
+        <tr><td>怀旧、可爱、社交属性</td><td>Y2K 复古</td></tr>
+        <tr><td>高级感、稀缺、距离感</td><td>暗黑奢华</td></tr>
+      </tbody>
+    </table></div>
+    <h4>AI PM Coach · 两页入口的视觉方向</h4>
+    <p>课程以严肃学习工具为定位，选用暖白背景、冷静深蓝、宋体标题和无衬线正文，圆角与阴影保持克制。进阶示例给出背景 <code>#f5f3ef</code> 和主色 <code>#2d5be3</code>。</p>
+    <p>本轮路径为落地页「开始测评」→ 测评介绍页「开始」→ 空白答题页。<a href="notes/ai-pm-coach-entry.md">查看两页文案、VCP 拆解与可复制 Prompt</a>。</p>
+    <h4>后续答题与结果页 · 课程进阶示例</h4>
+    <ul>
+      <li>答题页顶部放进度条、题号、维度标签。中间题干用 22px，下方选项间距 12px。</li>
+      <li>结果页用六轴雷达图，每轴 0–100。六个维度用协调的低饱和配色，避免彩虹色。</li>
+      <li>课程示例中，分数大于 80 的轴用绿表示强项，小于 60 的轴用橙提示补强。课程以橙代红，减轻批评感。</li>
+    </ul>
+    <p class="notebook-hint">补充分析 · 风格表用于选方向。分数阈值是示例，采用前需验证评分规则。结果建议同时显示文字与分数，方便用户识别。</p>
+    <details class="notebook-evidence">
+      <summary>查看三张课程截图</summary>
+      <div class="notebook-grid">
+        <figure><a href="notes/assets/ai-pm-coach/09.png"><img src="notes/assets/ai-pm-coach/09.png" loading="lazy" alt="感受与七类风格的对应表"></a><figcaption>感受和风格</figcaption></figure>
+        <figure><a href="notes/assets/ai-pm-coach/10.png"><img src="notes/assets/ai-pm-coach/10.png" loading="lazy" alt="严肃学习工具的配色、字体和结果反馈"></a><figcaption>学习工具的设计选择</figcaption></figure>
+        <figure><a href="notes/assets/ai-pm-coach/11.png"><img src="notes/assets/ai-pm-coach/11.png" loading="lazy" alt="色值、答题布局和雷达图阈值"></a><figcaption>进阶视觉规格</figcaption></figure>
+      </div>
+    </details>
+  </article>
+</template>
+<template id="entry-page-lesson">
+  <article class="notebook-card notebook-course-entry">
+    <p class="notebook-kicker">课程内容 · 新增两张截图</p>
+    <h3>进入页面 · VCP</h3>
+    <p>课程给出的页面设计顺序由目的展开，再决定功能、信息、交互和设计。</p>
+    <ol class="notebook-flow" aria-label="进入页面的五个步骤">
+      <li>目的</li><li>功能</li><li>信息</li><li>交互</li><li>设计</li>
+    </ol>
+    <h4>案例 · 产品经理面试测评的入口页</h4>
+    <p>页面希望让用户快速理解产品功能，并尽快进入测评。课程从这两个目的推导出四项页面内容。</p>
+    <ul>
+      <li><strong>信息</strong> · 一句话说明产品功能和价值。</li>
+      <li><strong>信息</strong> · 一句话说明产品的特质。</li>
+      <li><strong>交互</strong> · 用大按钮呈现「开始测评」。</li>
+      <li><strong>信息</strong> · 用一行小字呈现「已经有 xxx 人完成测评」。</li>
+    </ul>
+    <details class="notebook-evidence">
+      <summary>查看两张课程截图</summary>
+      <div class="notebook-grid">
+        <figure><a href="course-entry-flow.png" target="_blank" rel="noopener"><img src="course-entry-flow.png" loading="lazy" width="534" height="793" alt="课程图示依次为目的、功能、信息、交互、设计"></a><figcaption>截图 1 · 进入页面的五个步骤</figcaption></figure>
+        <figure><a href="course-entry-purpose.png" target="_blank" rel="noopener"><img src="course-entry-purpose.png" loading="lazy" width="1602" height="1015" alt="课程以测评入口页演示如何从页面目的推导信息和交互"></a><figcaption>截图 2 · 测评入口页的目的与内容，录播约 12:26</figcaption></figure>
+      </div>
+    </details>
+  </article>
+</template>
+<script>
+(() => {
+  const stage = page => document.querySelector('.stage[data-page="' + page + '"]');
+  const course = document.getElementById('notebook-course-content');
+  const graphicStage = document.createElement('section');
+  graphicStage.className = 'stage';
+  graphicStage.dataset.page = 'graphic-styles';
+  const graphicIndex = document.getElementById('graphic-style-index');
+  graphicStage.append(graphicIndex.content.cloneNode(true));
+  document.getElementById('mainPane').append(graphicStage);
+  graphicStage.querySelector('.graphic-style-grid').addEventListener('click', async event => {
+    const button = event.target.closest('[data-copy-graphic]');
+    if (!button) return;
+    const prompt = button.previousElementSibling;
+    try {
+      await navigator.clipboard.writeText(prompt.value);
+      button.textContent = '已复制';
+      setTimeout(() => { button.textContent = '复制提示词'; }, 1400);
+    } catch {
+      prompt.focus();
+      prompt.select();
+    }
+  });
+  const lesson = document.getElementById('entry-page-lesson');
+  const visualLesson = document.getElementById('coach-visual-lesson');
+  const mvpLesson = document.getElementById('coach-mvp-lesson');
+  const assessmentLesson = document.getElementById('coach-assessment-lesson');
+  course.previousElementSibling.textContent = '课程参考资料与早期番茄钟案例存档。';
+  const fieldNotes = stage('fields').querySelector('.source-cards');
+  if (fieldNotes) {
+    const wrapper = fieldNotes.parentElement;
+    const copy = wrapper.cloneNode(true);
+    const intro = copy.querySelector('.stage-intro');
+    if (intro) intro.remove();
+    course.append(copy);
+  }
+  for (const page of ['fields', 'framework', 'build', 'styles']) {
+    for (const note of stage(page).querySelectorAll('.source-learning')) {
+      course.append(note.cloneNode(true));
+    }
+  }
+  const requirementNote = stage('requirements').querySelector('.source-details');
+  if (requirementNote) course.prepend(requirementNote.cloneNode(true));
+  const nav = document.getElementById('treeNav');
+  const main = document.getElementById('mainPane');
+  const navButton = (page, title) => `<button class="tree-link indent" data-page="${page}">${title}</button>`;
+  const jump = (page, title) => `<button class="btn" data-jump="${page}">${title}</button>`;
+  const addStage = (page, title, group, content) => {
+    const section = document.createElement('section');
+    section.className = 'stage';
+    section.dataset.page = page;
+    section.innerHTML = `<div class="editor-card notebook-page"><p class="notebook-kicker">${group}</p><h2 class="stage-title">${title}</h2>${content}</div>`;
+    main.append(section);
+    return section.firstElementChild;
+  };
+
+  nav.firstElementChild.textContent = '通用方法与工作流';
+  const archiveLink = nav.querySelector('[data-page="course"]');
+  archiveLink.textContent = '课程参考资料';
+  nav.querySelector('[data-page="methods"]').after(archiveLink);
+  const generalCards = {
+    discovery: ['从用户最近一次实际经历提取触发、阻碍和结果，记录信息来源。','先定义必须走通的任务，再写下完成任务时可观察的验收条件。'],
+    journey: ['从触发时的状态、设备与环境开始，记录可能影响操作的限制。','逐步记录用户动作、系统回应和下一步，检查中断、回退与回访。'],
+    'page-design': ['确定该页的目的、核心任务、所需信息和操作反馈，再决定视觉层级。','定义默认、处理中、成功和异常状态，以及各状态的退出方式。'],
+    methods: ['把预期感受转成可检查的界面规则，例如减少干扰、突出主操作。','为每批指定输入、操作和可观察结果，记录依赖和待确认事项。']
+  };
+  for (const [page, descriptions] of Object.entries(generalCards)) {
+    stage(page).querySelectorAll('.notebook-card').forEach((card, index) => {
+      card.lastElementChild.textContent = descriptions[index];
+    });
+    stage(page).querySelector('[data-jump="course"]').textContent = '查看课程参考资料';
+  }
+
+  const pages = [
+    ['case-entry', '进入页面', '向转型求职者说明测评价值。首屏用「测出你的 AI PM 能力短板」作标题，副标题为「15 分钟，6 个维度，告诉你该补什么」。点击「开始测评」进入介绍页。「已有 1234 人完成测评」为内部演示文案。'],
+    ['case-intro', '测评介绍', '列出六个测评维度与预计用时 15 分钟。维度名称待确认。点击「开始」进入答题页。'],
+    ['case-questions', '答题', '上一课用 5 道模拟题演示交互。新课从整理后的题库随机抽取 15 道题，显示题干、选项、维度标签，以及「第 X 题 / 共 15 题」的进度。继续沿用「下一题」「跳过本题」与作答时暂缓显示对错的设计。'],
+    ['case-results', '测评结果', '上一课用模拟总分与六维样例演示页面。新课按本次作答计算各维度正确率，以「正确率 × 100」得到雷达图分数。诊断文字仍用模拟内容。总分算法、跳题口径和无作答维度的显示规则待确认。'],
+    ['case-diagnosis', '诊断'],
+    ['case-plan', '学习计划'],
+    ['case-retest', '复测']
+  ];
+  const caseLabel = '案例 · AI PM Coach';
+  const evidence = (src, alt) => `<details class="notebook-evidence"><summary>查看课程截图</summary><figure><a href="${src}"><img src="${src}" alt="${alt}" loading="lazy" style="max-width:620px"></a></figure></details>`;
+  const questionBank = addStage('case-question-bank', '答题 · 接入真实题库', caseLabel, `
+    <p class="stage-intro">沿用测评最小范围，把上一课的模拟题和模拟雷达分数替换为整理后的题库与本次作答。以下为课程规格。</p>
+    <ol>
+      <li><strong>设计数据模型</strong> · 基础字段为唯一 ID、题型（单选、多选、情景、简答）、题干、选项（选择题）、正确答案和参考答案（情景题）。标注字段为六个维度之一、考察点、难度（1–5）、解析、关键词。总作答次数、正确率和被标记次数属于上线后积累的动态字段。</li>
+      <li><strong>清洗原始题目</strong> · 按题整理成结构清晰的 Markdown，每题分出「问题」与「参考答案」。先看文件格式和长度，再选上下文能力合适的模型。</li>
+      <li><strong>构造标注流程</strong> · 课件以约 300 道 Markdown 题作示例，把代表性题目与参考答案交给 LLM，请它草拟批量改写和标注的提示词，并指定输出结构。</li>
+      <li><strong>改写与标注</strong> · 将原题改写为选择题，做归类、提取考察点和关键词，给出难度、答案及解析。课件示例保留原题，另列题目类别、考察点、难点、关键词、选择题、正确答案和解析。</li>
+      <li><strong>接入答题与结果页</strong> · 使用课件中的 <code>structured_pm_interview_question_bank.md</code>，随机抽 15 题。答完后按维度计算正确率，再乘以 100 渲染六轴雷达图。诊断文字暂用模拟内容，LLM 诊断留到后续课程。</li>
+    </ol>
+    <p><strong>记录持久化</strong> · 课程用 <code>localStorage</code> 保存每题题号、用户答案、是否正确和用时，刷新页面后历史仍可读取。</p>
+    <p class="notebook-hint">补充验收 · 先用小批样题核对答案与标签，再检查抽题有无重复、刷新后历史能否读取。随机抽题能否覆盖六维、跳题是否计入分母、缺题维度如何显示，均为待确认项。</p>
+    <div class="framework-btns">${jump('case-questions','返回答题')}${jump('case-results','查看测评结果')}</div>
+    <details class="notebook-evidence"><summary>查看 15 张课件原图</summary><div class="notebook-grid" data-question-bank-sources></div></details>`);
+  const sourceCaptions = ['用户旅程','MVP 范围','本节课内容','接入流程','基础字段','数据清洗','动态字段','标注字段','转换目标','清洗目标与模型选择','标注字段回顾','标注目标','用 LLM 起草提示词','标注输出示例','接入真实数据'];
+  questionBank.querySelector('[data-question-bank-sources]').innerHTML = sourceCaptions.map((caption,index) => {
+    const src = `notes/assets/ai-pm-question-bank/${String(index+1).padStart(2,'0')}.png`;
+    return `<figure><a href="${src}"><img src="${src}" alt="${caption}" loading="lazy"></a><figcaption>${caption}</figcaption></figure>`;
+  }).join('');
+  addStage('case-testing', '功能闭环与产品测试', caseLabel, `
+    <p>本节课开场展示了测评结果页：综合能力为 40 分，下方有六维雷达图和维度诊断。截图中的调试记录指出，结果页读取的维度分数字段与 CAT 保存的字段不一致，造成结果读取失败。40 分是截图中的运行结果。</p>
+    <h3>补充测试清单</h3>
+    <ol>
+      <li>从「开始测评」走完作答与提交，检查结果页显示的是本次记录。</li>
+      <li>用已知答案和预期分数核对 CAT 状态、保存记录、总分与雷达图读数。刷新后复查结果。</li>
+      <li>检查旧记录或缺少维度分数时的页面提示，以及重新测评时是否读取了新记录。</li>
+    </ol>
+    <p><strong>案例完成时的复盘提醒</strong> · 提取可在其他 Vibe Coding 项目中复用的框架，把端到端测试、数据交接和回归检查纳入模板。</p>
+    ${evidence('notes/assets/ai-pm-coach/17.png','功能闭环课程开场与结果页调试')}`);
+  const comparison = addStage('case-competition', '竞品分析与差异化', caseLabel, `
+    <p>课件建议在基础流程跑通后，看其他产品解决什么问题、为什么这么做，以及哪种做法更适合目标用户。</p>
+    <div class="compare-scroll"><table class="source-table">
+      <thead><tr><th scope="col">观察对象</th><th scope="col">案例中看到的价值</th><th scope="col">AI PM Coach 的启发</th></tr></thead>
+      <tbody>
+        <tr><td>牛客网 · 大厂真题题库</td><td>观察到的题库入口以真题和答案的信息价值为主。推荐排序可能未按最新排列，待核实。</td><td>让题目来源与时效更清楚，并在练习后告诉用户如何补短板。</td></tr>
+        <tr><td>人人都是产品经理</td><td>以文章和解析为主，依赖 UGC，读者自行学习。</td><td>把内容连到测评和有针对性的练习。</td></tr>
+        <tr><td>Product Management Exercises</td><td>全球大厂开放题、严格的题目与训练分类、社区拟答和官方反馈。课程认为深度拆题适合学习，临近面试时完成成本可能较高。</td><td>借鉴分类和解析质量，用较短的测评定位值得优先练的知识点。</td></tr>
+      </tbody>
+    </table></div>
+    <p class="notebook-hint">以上来自课程与补充观察，范围限于讨论的题库和内容入口。</p>
+    <p><strong>差异化假设</strong> · 面向转型求职者，把题库、短板诊断、针对性解析和练习串起来。固定题量容易让高水平用户重复答容易的题，也可能让初学者连续答错而难以定位水平。课程由此提出简化 CAT。</p>
+    <div class="framework-btns">${jump('case-cat','查看简化 CAT')}</div>`);
+  const adaptive = addStage('case-cat', '答题 · 简化 CAT 自适应', caseLabel, `
+    <p>课件提出从固定抽取 15 题改为按作答调整难度的规则版。选择简化规则是为了控制工程成本，限制题量是为了照顾用户耐心，难题答错给较高贡献区间是为鼓励探索。</p>
+    <ol>
+      <li>维护每个维度的当前难度，初始为 3。轮询尚未测够 3 题的维度，在该维度内随机抽当前难度档的题。</li>
+      <li>答对只把本维度难度加 1，上限 5。答错减 1，下限 1。</li>
+      <li>按贡献更新本维度分数。新分数 = 旧分数 × 0.7 + 本题贡献 × 0.3。在控制台记录每题的抽题决策与分数变化。LLM 可协助起草规则，运行时由代码执行。</li>
+    </ol>
+    <div class="compare-scroll"><table class="source-table"><thead><tr><th scope="col">题目难度</th><th scope="col">答对贡献</th><th scope="col">答错贡献</th></tr></thead><tbody>
+      <tr><td>低 · 1–2</td><td>50–60</td><td>20–30</td></tr><tr><td>中 · 3</td><td>70–80</td><td>40–50</td></tr><tr><td>高 · 4–5</td><td>90–100</td><td>50–60</td></tr>
+    </tbody></table></div>
+    <h4>课件冲突与待定规则</h4>
+    <p>课件同时要求六维各至少 3 题、总题数上限 15 题，前者至少需要 18 题。可评估保留 15 题并改为每维至少 2 题，或保留每维至少 3 题并将上限提高至至少 18 题。初始分数、贡献区间如何取值、跳题与缺题如何处理也待确认。</p>
+    <p class="notebook-hint">补充分析 · 可与固定 15 题版本对照，检查耗时、完成率和短板识别的一致性。该分数是课程提出的启发式估计。</p>
+    <p><a href="notes/ai-pm-competition-cat.md">完整课件索引与规则记录</a></p>
+    <div class="framework-btns">${jump('case-question-bank','返回真实题库')}${jump('case-results','查看测评结果')}</div>`);
+  const competitionCaptions = ['从竞品思考差异化','什么是竞品','产品品味','竞品分析的核心','牛客题库','人人都是产品经理','Product Management Exercises','差异化思考','自适应方向','简化 CAT','规则取舍','CAT 提示词','与 LLM 协作'];
+  for (const [card, start, end] of [[comparison,0,8],[adaptive,8,13]]) {
+    card.insertAdjacentHTML('beforeend', `<details class="notebook-evidence"><summary>查看课件原图</summary><div class="notebook-grid">${competitionCaptions.slice(start,end).map((caption,index) => {
+      const src = `notes/assets/ai-pm-competition-cat/${String(start+index+1).padStart(2,'0')}.png`;
+      return `<figure><a href="${src}"><img src="${src}" alt="${caption}" loading="lazy"></a><figcaption>${caption}</figcaption></figure>`;
+    }).join('')}</div></details>`);
+  }
+  addStage('case-analysis', '分析 · 需求、现状与场景', caseLabel, `
+    <p>目标用户是想转型为 AI 产品经理的人。需求内核是提高面试通过的机会。课程列出刷题、查看错题和正确答案等办法，候选价值包括题目丰富度、精准度与更新。</p>
+    <p>现有做法包括搜索题库和真题解析。接着调查用户在哪一步受阻、为什么停用、哪些问题仍未解决。</p>
+    <ul><li>下班后想尝试转型，需要快速开始及学习内容。</li><li>周末有两小时，希望系统测评并查看结果。</li><li>连续学了一周，希望看进度变化。</li><li>面试前一天，需要针对短板查漏补缺。</li></ul>
+    <p><a href="notes/ai-pm-interview.md">完整需求分析、证据与场景档案</a></p>
+    ${evidence('notes/assets/ai-pm/01.png', '需求分析基础信息')}
+    <div class="framework-btns">${jump('case-journey','下一步 · 用户旅程')}${jump('case-competition','查看竞品分析')}</div>`);
+  addStage('case-journey', '画出用户旅程', caseLabel, `
+    <p>把场景中的用户任务排成课程主路径。点击节点查看对应页面。</p>
+    <ol class="journey-map">${pages.map(([id, title]) => `<li>${jump(id,title)}</li>`).join('')}</ol>
+    ${evidence('notes/assets/ai-pm/10.png', '从进入页面到复测的七步旅程')}
+    <div class="framework-btns">${jump('case-scope','查看 MVP 取舍与视觉参考')}</div>`);
+  pages.forEach(([id, title, content], index) => {
+    const next = pages[index + 1];
+    const card = addStage(id, title, caseLabel, `<p>${content || '待补课程笔记。'}</p>
+      <div class="framework-btns">${jump('case-journey','返回旅程')}${next ? jump(next[0],next[1]) : ''}</div>`);
+    if (content) {
+      const refs = ['02','03','15','16'];
+      card.querySelector('.framework-btns').insertAdjacentHTML('beforebegin', evidence(`notes/assets/ai-pm-coach/${refs[index]}.png`, title + '课件'));
+    }
+    if (id === 'case-questions' || id === 'case-results') {
+      card.querySelector('.framework-btns').insertAdjacentHTML('afterbegin', jump('case-question-bank','接入真实题库') + jump('case-cat','简化 CAT 自适应'));
+    }
+  });
+  const scope = addStage('case-scope', '案例补充 · MVP 与视觉规格', caseLabel, '<p><a href="notes/ai-pm-coach-entry.md">完整案例与原图索引</a></p>');
+  for (const template of [lesson, mvpLesson, visualLesson, assessmentLesson]) {
+    const archive = document.createElement('details');
+    archive.className = 'notebook-evidence';
+    const summary = document.createElement('summary');
+    summary.textContent = template.content.querySelector('h3').textContent;
+    archive.append(summary, template.content.cloneNode(true));
+    scope.append(archive);
+  }
+
+  const toolHeading = nav.querySelector('.notebook-generator');
+  const navBranch = (page, title, children) => `<div class="nav-branch">
+    <div class="nav-branch-row">${navButton(page,title)}<button type="button" class="nav-branch-toggle" aria-label="${title}的子目录" aria-expanded="false" aria-controls="nav-children-${page}"></button></div>
+    <div class="nav-branch-children" id="nav-children-${page}" hidden>${children}</div>
+  </div>`;
+  const journeyLinks = pages.map(([id,title],index) => {
+    const label = `${index+1} · ${title}`;
+    return id === 'case-questions'
+      ? navBranch(id,label,navButton('case-question-bank','接入真实题库') + navButton('case-cat','简化 CAT 自适应'))
+      : navButton(id,label);
+  }).join('');
+  toolHeading.insertAdjacentHTML('beforebegin', `<div class="tree-heading notebook-generator">案例 · AI PM Coach</div>
+    ${navBranch('case-analysis','分析 · 需求、现状与场景',navButton('case-competition','竞品分析与差异化'))}
+    ${navBranch('case-journey','画出用户旅程',journeyLinks)}
+    ${navButton('case-testing','功能闭环与产品测试')}
+    ${navButton('case-scope','补充 · MVP 与视觉')}`);
+  const interactionReference = addStage('interaction-reference', '交互设计 Reference', '日常交互灵感', `
+    <p class="stage-intro">Pardon 视频笔记 · 约 3 分 23 秒。固定少量来源，先筛选和摘要，再挑值得拆解的案例。</p>
+    <h3>日常看什么</h3>
+    <ul>
+      <li><strong>Awwwards</strong> · 观察完整网页的布局、节奏和鼠标响应。视频所示蝴蝶项目待确认。<a href="https://www.awwwards.com/websites/sites_of_the_day/" target="_blank" rel="noopener">Site of the Day</a></li>
+      <li><strong>HeyDesigner</strong> · 从刊选的设计文章与工具中筛选 UI 和交互内容。<a href="https://heydesigner.com/" target="_blank" rel="noopener">官网</a> · <a href="https://heydesigner.com/rss.xml" target="_blank" rel="noopener">RSS</a></li>
+      <li><strong>X 上的设计师动态</strong> · 官方工具名称为 X API，转写里的第三方服务仍待辨认。<a href="https://docs.x.com/x-api/introduction" target="_blank" rel="noopener">X API 官方文档</a></li>
+    </ul>
+    <h3>案例卡片</h3>
+    <p class="notebook-hint">点击播放本地交互示意。作品和技术参考见各卡片末尾。</p>
+    <div class="notebook-grid">
+      <article class="notebook-card"><h4>子菜单的指针容错</h4>
+        <div class="interaction-demo demo-menu" aria-hidden="true">
+          <span class="demo-edit">编辑</span>
+          <span class="demo-menu-trigger"><i>撤销</i><i>重做</i><b>复制为 ›</b><i>分享 ›</i></span>
+          <span class="demo-corridor" data-demo-motion></span>
+          <span class="demo-menu-panel" data-demo-motion><i>文本</i><b>Markdown</b></span>
+          <span class="demo-pointer" data-demo-motion>➤</span>
+        </div>
+        <button type="button" class="btn" data-demo="menu">播放斜向移入</button>
+        <p>从「复制为」斜向移入「Markdown」时，即使经过「分享」附近，蓝色容错区也会让原子菜单保持打开。</p>
+        <p><a href="https://floating-ui.com/docs/usehover#safepolygon" target="_blank" rel="noopener">动画参考 · Floating UI 的 safePolygon 原演示</a></p>
+      </article>
+      <article class="notebook-card"><h4>可玩的弹球作品集</h4>
+        <div class="interaction-demo" aria-hidden="true"><span class="demo-bumper"></span><span class="demo-flipper"></span><span class="demo-ball" data-demo-motion></span></div>
+        <button type="button" class="btn" data-demo="pinball">播放弹球碰撞</button>
+        <p>用拨片、碰撞和回弹让访客亲身体验作品。视频作者待确认。Bryce Matsumori 的作品是可核实的同类参考。</p>
+        <p><a href="https://portfolio.bryce.town/gravity-pinball/" target="_blank" rel="noopener">Bryce Matsumori · Gravity Pinball</a></p>
+      </article>
+      <article class="notebook-card"><h4>小熊关闭按钮与钱币动效</h4>
+        <div class="interaction-demo" aria-hidden="true"><span class="demo-bear" data-demo-motion>🐻 ×</span><span class="demo-coin" data-demo-motion>◈</span></div>
+        <button type="button" class="btn" data-demo="feedback">播放点击反馈</button>
+        <p>用按压和短促反馈示意控件接收到操作。视频原作者与原帖待确认。</p>
+        <p><a href="https://emilkowal.ski/ui/7-practical-animation-tips" target="_blank" rel="noopener">同类技巧 · Emil 的按钮反馈</a></p>
+      </article>
+    </div>
+    <h3>把灵感积累成简报</h3>
+    <p>按「固定来源 → 定期收集 → AI 筛选与摘要 → 人工挑选」整理。网站可查是否提供 RSS，设计师动态可查相应 API 或服务。视频中的服务名、价格和额度有待核实。</p>
+    <p>每条轻量笔记记录原始链接、值得借鉴的行为、解决的问题和可应用的项目。定期挑一个小交互复刻。</p>
+    <label for="interaction-brief-prompt">可复制的 AI 灵感简报提示词</label>
+    <textarea class="form-control" id="interaction-brief-prompt" rows="8" readonly style="display:block;width:100%">请根据我提供的设计文章、网站和设计师动态，整理一份 UI／交互灵感简报。
+优先收录有演示的交互、能改善易用性的细节，以及有借鉴价值的网页或作品集。
+每条给出名称和原始链接、一句话概括、可学习的交互细节、适用场景，以及是否值得深入研究和原因。
+去除重复条目及缺少实质信息的宣传。人名、工具名、价格或技术实现无法确认时，请标为待核实。</textarea>
+    <button type="button" class="btn" data-copy-interaction-brief>复制简报提示词</button>
+    <div class="framework-btns">${jump('single-page','打开单页 VCP Prompt')}${jump('build','打开 Build / 验证流程')}</div>`);
+  interactionReference.querySelector('[data-copy-interaction-brief]').addEventListener('click', async event => {
+    const button = event.currentTarget;
+    const prompt = document.getElementById('interaction-brief-prompt');
+    try {
+      await navigator.clipboard.writeText(prompt.value);
+      button.textContent = '已复制';
+      setTimeout(() => { button.textContent = '复制简报提示词'; }, 1400);
+    } catch {
+      prompt.focus();
+      prompt.select();
+    }
+  });
+  const demoFrames = {
+    menu: [
+      [{opacity:0,offset:0},{opacity:1,offset:.28},{opacity:1,offset:.72},{opacity:0,offset:1}],
+      [{opacity:0,offset:0},{opacity:1,offset:.24},{opacity:1,offset:1}],
+      [{left:'25%',top:'83px',offset:0},{left:'41%',top:'86px',offset:.28},{left:'62%',top:'111px',offset:.72},{left:'79%',top:'111px',offset:1}]
+    ],
+    pinball: [[{left:'19%',bottom:'16px'},{left:'46%',bottom:'49px'},{left:'80%',bottom:'29px'},{left:'70%',bottom:'16px'}]],
+    feedback: [
+      [{transform:'scale(1)'},{transform:'scale(.84)'},{transform:'scale(1)'}],
+      [{transform:'translateY(0)',opacity:0},{transform:'translateY(-25px)',opacity:1},{transform:'translateY(-36px)',opacity:0}]
+    ]
+  };
+  interactionReference.querySelectorAll('[data-demo]').forEach(button => {
+    button.addEventListener('click', () => {
+      const pieces = button.previousElementSibling.querySelectorAll('[data-demo-motion]');
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      pieces.forEach((piece, index) => {
+        piece.getAnimations().forEach(animation => animation.cancel());
+        piece.animate(demoFrames[button.dataset.demo][index], {duration:reducedMotion ? 1 : 1000, easing:'ease-in-out', fill:'forwards'});
+      });
+    });
+  });
+  const styleLink = nav.querySelector('[data-page="styles"]');
+  styleLink.textContent = '风格偏好';
+  nav.querySelectorAll('.tree-heading').forEach(heading => {
+    if (heading.nextElementSibling === styleLink) heading.remove();
+  });
+  toolHeading.insertAdjacentHTML('beforebegin', '<div class="tree-heading notebook-generator">风格索引</div>');
+  toolHeading.before(styleLink);
+  toolHeading.insertAdjacentHTML('beforebegin', navButton('graphic-styles','平面设计风格'));
+  toolHeading.insertAdjacentHTML('beforebegin', navButton('interaction-reference','交互设计 Reference'));
+  const toolsNav = document.createElement('details');
+  toolsNav.className = 'tool-navigation';
+  toolsNav.innerHTML = '<summary class="tree-heading">打开 Prompt Generator 工具</summary>';
+  while (toolHeading.nextElementSibling) toolsNav.append(toolHeading.nextElementSibling);
+  toolHeading.insertAdjacentHTML('afterend', navButton('generator-guide','讲解 / 解析索引'));
+  nav.append(toolsNav);
+  addStage('generator-guide', 'Prompt Generator · 讲解与解析', '工具说明', `
+    <ol>
+      <li>P13 与需求解析用于澄清用户、核心问题和场景，并记录观察证据、替代方案与待验证假设。${jump('requirements','打开需求表单')}</li>
+      <li>基础 VCP 从目标、风格、技术、功能和约束组织项目 Prompt。五层设计补充产品、交互、内容、工程和参考系。${jump('framework','打开基础 VCP')}</li>
+      <li>单页 VCP 按目的、功能、信息、交互、设计填写，可附验收条件。${jump('single-page','打开单页工具')}</li>
+      <li>Build 记录范围、构建顺序和验收。整合输出汇总当前草稿。${jump('all','查看整合输出')}</li>
+    </ol>`);
+  const setBranch = (children, expanded) => {
+    children.hidden = !expanded;
+    children.previousElementSibling.querySelector('.nav-branch-toggle').setAttribute('aria-expanded', String(expanded));
+  };
+  nav.addEventListener('click', event => {
+    const toggle = event.target.closest('.nav-branch-toggle');
+    if (toggle) {
+      const children = document.getElementById(toggle.getAttribute('aria-controls'));
+      setBranch(children, children.hidden);
+    }
+  });
+  const revealNavItem = page => {
+    const item = nav.querySelector(`[data-page="${page}"]`);
+    if (!item) return;
+    if (toolsNav.contains(item)) toolsNav.open = true;
+    for (let group = item.closest('.nav-branch-children'); group; group = group.parentElement.closest('.nav-branch-children')) {
+      setBranch(group, true);
+    }
+  };
+  document.addEventListener('click', event => {
+    const link = event.target.closest('button[data-page], button[data-jump]');
+    if (link) revealNavItem(link.dataset.jump || link.dataset.page);
+  });
+  const savedPage = [...nav.querySelectorAll('[data-page]')].find(button => button.dataset.page === sessionStorage.getItem('vibe-notebook-page'));
+  if (savedPage) {
+    revealNavItem(savedPage.dataset.page);
+    if (!main.querySelector('.stage.active')) savedPage.click();
+  }
+  stage('overview').querySelector('.framework-btns').insertAdjacentHTML('afterbegin', jump('discovery','通用工作流') + jump('case-analysis','AI PM Coach 案例') + jump('generator-guide','生成器讲解'));
+})();
+</script>
+</body></html>
