@@ -14,6 +14,8 @@
 
 ## 更新记录
 
+- Product Notebook 首页为「我的工作台」。顶部提供通用方法与工作流、案例分析、Prompt Generator 工具、PRD 框架指引、风格索引五个入口。首页 Story Design 导图可跳到对应 PRD 章节。
+
 - 新增[竞品分析与简化 CAT](notes/ai-pm-competition-cat.md)，从「分析」及「答题」进入，归档 13 张课件。
 
 ### 2026-11-23 · 真实题库接入
